@@ -1,0 +1,44 @@
+.meat{
+    background-color: rgb(250, 151, 151);
+}
+.vegetables{
+    background-color: rgb(154, 199, 154);
+}
+.dairy{
+    background-color: rgb(238, 238, 161);
+}
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-weight: bold;
+    color: rgb(124, 28, 28);
+    text-decoration: underline;
+    margin: 30px;
+}
+h2:hover{
+    color: rgb(184, 112, 24);
+    font-style: oblique;
+    background-color: black;
+    
+
+}
+p{
+    font-style: italic;
+    color: rgb(3, 3, 51);
+    font-size: 20px;
+}
+body{
+    background-color: bisque ;
+}
+*{
+    text-align: center;
+    
+}
+ul{
+    list-style-type: none;
+    padding: 0px;
+}
+li{
+    padding: 10px;
+    display: block;
+}
